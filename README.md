@@ -1,2 +1,2 @@
 # Tugas-Konversi-Bilangan
-Tugas Untuik UTS
+Tugas Untuk UTS
